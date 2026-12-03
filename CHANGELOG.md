@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1 (2026-12-03)
+
+Declares the TeX package it needs (`needs_tex`: biblatex-chicago). SlideMage 1.1.0 and later check for it when the format is installed and at every start, and offer to install it when it is missing; older versions ignore the key. The format itself is unchanged.
+
 ## v1.0.0 (2026-11-06)
 
 First release: the Chicago author-date citation format for SlideMage 0.13.0 or later.
