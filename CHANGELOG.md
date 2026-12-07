@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.3 (2026-12-07)
+
+The format now also declares xstring (`needs_tex` in `citation.toml`), which biblatex-chicago loads. TeX Live's package manager installs no dependencies, so a TeX installation with biblatex-chicago but without xstring failed only when a deck was compiled; SlideMage now checks for it and offers to install it. A new CI check compiles the format and its manual slides on a minimal TeX Live, through SlideMage's package compile check. The format itself is unchanged.
+
 ## v1.0.2 (2026-12-06)
 
 Two slides for the SlideMage manual (Part C, "Your citation formats"): how to cite with Chicago author-date and what the citations look like, then the reference list, both pictures compiled by SlideMage on each computer with the installed format. SlideMage adds them to the manual when the format is installed and removes them when it is uninstalled. This release needs SlideMage 1.3 or later; older SlideMage keeps offering v1.0.1. The format itself is unchanged.
