@@ -14,4 +14,5 @@ manual_slides = ["5ba-EN-Citation-Format-Chicago-Author-Date",
                  "5bb-EN-Chicago-Author-Date-Reference-List"]
 needs_tex = [                            # beyond SlideMage's own TeX needs (docs/CITATION_PACKAGE.md)
     {file = "biblatex-chicago.sty", package = "biblatex-chicago", debian = "texlive-bibtex-extra", fedora = "texlive-biblatex-chicago"},
+    {file = "xstring.sty", package = "xstring", debian = "texlive-latex-extra", fedora = "texlive-xstring"},
 ]
